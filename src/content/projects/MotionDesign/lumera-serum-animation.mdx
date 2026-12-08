@@ -1,0 +1,73 @@
+---
+title: "Lumera · Serum Animation"
+summary: "A self-initiated cosmetic product film: a fully modelled glass bottle and pipette, liquid experiments, and a soft studio presentation."
+direction: "motion-design"
+date: 2026-11-01
+mediaLayout: "inline"
+priority: 8
+featured: true
+tags: ["Blender", "Product Animation", "Cycles", "High-poly"]
+cover: "projects/MotionDesign/Lumera/Hero.webp"
+gallery:
+  - image: "projects/MotionDesign/Lumera/Hero.webp"
+    alt: "Lumera: the final bottle composition"
+    caption: "Lumera: the final bottle composition"
+    showInCards: true
+  - image: "projects/MotionDesign/Lumera/Pipette.webp"
+    alt: "The modelled pipette and a drop of serum"
+    caption: "The modelled pipette and a drop of serum"
+    showInCards: true
+  - image: "projects/MotionDesign/Lumera/Liquid.webp"
+    alt: "A close-up from the liquid sequence"
+    caption: "A close-up from the liquid sequence"
+    showInCards: true
+videos:
+  - title: "Product film"
+    poster: "projects/MotionDesign/Lumera/Hero.webp"
+    autoplay: true
+    muted: true
+    loop: true
+    autoAspect: true
+    showInCards: false
+    sources:
+      - src: "projects/MotionDesign/Lumera/Film.mp4"
+        type: "video/mp4"
+models:
+  - title: "Lumera · Bottle and pipette"
+    kind: "glb"
+    presentation: "studio"
+    src: "projects/MotionDesign/Lumera/Models/Lumera.glb"
+    poster: "projects/MotionDesign/Lumera/Models/Lumera_preview.png"
+    showInCards: false
+---
+
+## Soft light and a premium cosmetic look
+
+Lumera was the first of three product films I made in November 2026 to demonstrate animation services for Fiverr. I planned the shots myself and explored high-poly modelling, cinematic presentation, and photorealistic materials. For this film, the intended feeling was premium, clean, and soft.
+
+<Video index={1} group open />
+
+## Geometry and several approaches to liquid
+
+I modelled the bottle and pipette from scratch, including the glass walls and thread. Different shots used different solutions: Mantaflow for some liquid movement, a static liquid mesh for calmer shots, and rigid-body motion for the drop. A Boolean modifier helped imitate the changing liquid level inside the pipette.
+
+The rotating bottle was the most demanding shot. Simulating liquid inside a closed volume was expensive on my laptop and could produce leaks or unexpected volume loss. I used the different techniques according to what each shot needed.
+
+<Gallery indices={[2, 3]} group open />
+
+## Inspect the bottle
+
+The interactive model presents the bottle, pipette, and thread for close inspection. The final film shows the liquid movement and the complete lighting setup.
+
+<Models index={1} group open />
+
+## Workflow & authorship
+
+I created the model, scene, materials, and animation. The fictional Lumera name, logo, and label artwork were AI-generated; I prepared the textures for use on the model.
+
+I used Substance Painter for more involved materials and Photoshop to prepare textures. AI consultation helped me learn unfamiliar lighting, material, and Geometry Nodes techniques; I also used occasional helper scripts. Some setups across the series used external HDRI maps.
+
+I made this film over roughly three to four full working days. It was rendered in Blender Cycles on a mobile GTX 1660 Ti using GPU-only rendering. Across this series, an animation render typically took seven to ten hours, excluding rerenders.
+
+<Image index={1} group open />
+

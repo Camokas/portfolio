@@ -7,6 +7,7 @@ import { toTheSkyTranslations } from "./toTheSkyTranslations";
 import { buildestUETranslations } from "./buildestUETranslations";
 import { buildestUnityTranslations } from "./buildestUnityTranslations";
 import { smallPrototypesTranslations } from "./smallPrototypesTranslations";
+import { productAnimationTranslations } from "./productAnimationTranslations";
 export type SiteLanguage = "en" | "ru";
 
 /**
@@ -616,6 +617,7 @@ export const russianTranslations: Record<string, string> = {
 	...buildestUETranslations,
 	...buildestUnityTranslations,
 	...smallPrototypesTranslations,
+	...productAnimationTranslations,
 };
 
 export function translateExact(value: string, language: SiteLanguage): string {
