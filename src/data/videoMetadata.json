@@ -431,22 +431,22 @@
     "poster": "projects/GameDevelopming/Misform/Misform_Trailer-poster.webp",
     "hash": "b85ec3d1528fb6a8370f8dc009af62994d9a51a12cc57789f762a88d66048c12"
   },
-  "projects/MotionDesign/Lumera/Film.mp4": {
+  "projects/3DModeling/Lumera/Film.mp4": {
     "width": 1920,
     "height": 1080,
-    "poster": "projects/MotionDesign/Lumera/Hero.webp",
+    "poster": "projects/3DModeling/Lumera/Hero.webp",
     "hash": "ce09faaf1b4bc7d3162b01b89c1421399db9fde5381dd7568334a6e48200a6a4"
   },
-  "projects/MotionDesign/TWSEarphones/Film.mp4": {
+  "projects/3DModeling/TWSEarphones/Film.mp4": {
     "width": 1920,
     "height": 1080,
-    "poster": "projects/MotionDesign/TWSEarphones/Hero.webp",
+    "poster": "projects/3DModeling/TWSEarphones/Hero.webp",
     "hash": "9ba9537c6ed61091577c51069590db24db893481308d1170e8c5102153e0cae3"
   },
-  "projects/MotionDesign/VOLTRA/Film.mp4": {
+  "projects/3DModeling/VOLTRA/Film.mp4": {
     "width": 1920,
     "height": 1080,
-    "poster": "projects/MotionDesign/VOLTRA/Hero.webp",
+    "poster": "projects/3DModeling/VOLTRA/Hero.webp",
     "hash": "b9c8ebaaca8cdab22455867e1f919683420069ea122f6c045b2c6fa26409ed0e"
   }
 }

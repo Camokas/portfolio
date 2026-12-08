@@ -1,56 +1,37 @@
 ---
 title: "VOLTRA · Energy Drink Animation"
 summary: "A fictional energy-drink film with a rigged opening mechanism, Geometry Nodes spray and condensation, ice, and three flavour variants."
-direction: "motion-design"
+direction: "3d-modeling"
 date: 2026-11-01
 mediaLayout: "inline"
 priority: 8
 featured: true
 tags: ["Blender", "Product Animation", "Cycles", "High-poly"]
-cover: "projects/MotionDesign/VOLTRA/Hero.webp"
+cover: "projects/3DModeling/VOLTRA/Hero.webp"
 gallery:
-  - image: "projects/MotionDesign/VOLTRA/Hero.webp"
+  - image: "projects/3DModeling/VOLTRA/Hero.webp"
     alt: "VOLTRA: three variants in the final composition"
     caption: "VOLTRA: three variants in the final composition"
     showInCards: true
-  - image: "projects/MotionDesign/VOLTRA/Opening.webp"
+  - image: "projects/3DModeling/VOLTRA/Opening.webp"
     alt: "The animated pull tab and spray"
     caption: "The animated pull tab and spray"
     showInCards: true
-  - image: "projects/MotionDesign/VOLTRA/Condensation.webp"
+  - image: "projects/3DModeling/VOLTRA/Condensation.webp"
     alt: "A close-up of the can and condensation"
     caption: "A close-up of the can and condensation"
     showInCards: true
 videos:
   - title: "Product film"
-    poster: "projects/MotionDesign/VOLTRA/Hero.webp"
+    poster: "projects/3DModeling/VOLTRA/Hero.webp"
     autoplay: true
     muted: true
     loop: true
     autoAspect: true
     showInCards: false
     sources:
-      - src: "projects/MotionDesign/VOLTRA/Film.mp4"
+      - src: "projects/3DModeling/VOLTRA/Film.mp4"
         type: "video/mp4"
-models:
-  - title: "VOLTRA · Original"
-    kind: "glb"
-    presentation: "studio"
-    src: "projects/MotionDesign/VOLTRA/Models/Original.glb"
-    poster: "projects/MotionDesign/VOLTRA/Models/Original_preview.png"
-    showInCards: false
-  - title: "VOLTRA · Berry"
-    kind: "glb"
-    presentation: "studio"
-    src: "projects/MotionDesign/VOLTRA/Models/Berry.glb"
-    poster: "projects/MotionDesign/VOLTRA/Models/Berry_preview.png"
-    showInCards: false
-  - title: "VOLTRA · Orange"
-    kind: "glb"
-    presentation: "studio"
-    src: "projects/MotionDesign/VOLTRA/Models/Orange.glb"
-    poster: "projects/MotionDesign/VOLTRA/Models/Orange_preview.png"
-    showInCards: false
 ---
 
 ## A more energetic product film
@@ -65,12 +46,6 @@ The pull tab and opening panel are animated with bones and vertex weights so sel
 
 <Gallery indices={[2, 3]} group open />
 
-## Inspect the three cans
-
-The viewer presents the three can variants separately, including their modelled opening elements. The film brings them together with the procedural effects, ice, and lighting.
-
-<Models indices={[1, 2, 3]} group open />
-
 ## Workflow & authorship
 
 I created the product models, scene, materials, and animation. The fictional VOLTRA name, logo, and label textures were AI-generated. The three designs represent different flavours.
@@ -80,4 +55,3 @@ I used Substance Painter for more involved materials and Photoshop to prepare te
 I made this film over roughly three to four full working days. It was rendered in Blender Cycles on a mobile GTX 1660 Ti using GPU-only rendering. Across this series, an animation render typically took seven to ten hours, excluding rerenders.
 
 <Image index={1} group open />
-

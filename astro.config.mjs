@@ -11,6 +11,11 @@ export default defineConfig({
 	base: siteRepository.base,
 	trailingSlash: 'always',
 	output: 'static',
+	redirects: {
+		'/projects/motiondesign/lumera-serum-animation/': `${siteRepository.base}projects/3dmodeling/lumera-serum-animation/`,
+		'/projects/motiondesign/tws-earphones-product-animation/': `${siteRepository.base}projects/3dmodeling/tws-earphones-product-animation/`,
+		'/projects/motiondesign/voltra-energy-drink-animation/': `${siteRepository.base}projects/3dmodeling/voltra-energy-drink-animation/`,
+	},
 	security: {
 		csp: {
 			algorithm: 'SHA-384',
